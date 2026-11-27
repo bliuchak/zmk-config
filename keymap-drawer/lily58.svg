@@ -387,6 +387,14 @@ path.combo {
 <text x="112" y="154" class="combo tap">DEL</text>
 </g>
 <g class="combo combopos-4">
+<rect rx="6" ry="6" x="742" y="186" width="28" height="26" class="combo"/>
+<text x="756" y="200" class="combo tap">\</text>
+</g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="798" y="197" width="28" height="26" class="combo"/>
+<text x="812" y="210" class="combo tap">|</text>
+</g>
+<g class="combo combopos-6">
 <path d="M462,266 l-163,0" class="combo"/>
 <path d="M462,266 l163,0" class="combo"/>
 <rect rx="6" ry="6" x="448" y="253" width="28" height="26" class="combo"/>

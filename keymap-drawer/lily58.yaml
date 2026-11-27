@@ -245,5 +245,11 @@ combos:
   k: BSPC
 - p: [25, 26]
   k: DEL
+- p: [46, 47]
+  k: \
+  l: [Base]
+- p: [47, 48]
+  k: '|'
+  l: [Base]
 - p: [52, 55]
   k: Adjust
